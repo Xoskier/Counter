@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Counter.Views"
+             x:Class="Counter.Views.MainPage"
+             Title="Counter">
+
+    <VerticalStackLayout Spacing="20" Padding="20" VerticalOptions="Center">
+        <Label x:Name="ValueLabel" Text="0" FontSize="Large" HorizontalOptions="Center" />
+        <HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+            <Button x:Name="DecrementButton" Text="-" WidthRequest="50" HeightRequest="50" Clicked="OnDecrementClicked" />
+            <Button x:Name="IncrementButton" Text="+" WidthRequest="50" HeightRequest="50" Clicked="OnIncrementClicked" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+
+</ContentPage>
